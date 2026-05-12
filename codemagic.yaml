@@ -60,9 +60,5 @@ workflows:
       app_store_connect:
         auth: integration
         submit_to_testflight: true
-        expire_build_submitted_for_review: true
         beta_groups:
           - Internal Testers
-        submit_to_app_store: false  # Change to true when ready to publish publicly
-        cancel_previous_submissions: true
-        release_type: MANUAL
